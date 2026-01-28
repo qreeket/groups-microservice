@@ -18,7 +18,7 @@ RUN go build -o main main.go
 
 
 # stage 2: run stage
-FROM alpine:latest
+FROM alpine:3.23.3
 
 # Move to working directory /app
 WORKDIR /app
